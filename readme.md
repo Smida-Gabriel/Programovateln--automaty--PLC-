@@ -227,7 +227,7 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 Jaký je princip zapojení odporového snímače teploty (např. Pt1000) a proč je pro přesné měření na velké vzdálenosti vhodnější použít snímač Pt1000 než Pt100, pokud máme k dispozici pouze standardní 2vodičové vedení?
 
 *Vaše odpověď:*
-`Odporový snímač měří teplotu na základě nelineární (resp. lineárně aproximační) závislosti elektrického odporu na teplotě (Pt100 má při 0 °C odpor $100\,\Omega$, Pt1000 má $1000\,\Omega$).`
+`Odporový snímač měří teplotu na základě nelineární (resp. lineárně aproximační) závislosti elektrického odporu na teplotě (Pt100 má při 0 °C odpor 100Ω Pt1000 má 1000Ω).`
 
 ---
 
