@@ -190,7 +190,7 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 
 | Typ signálu | Požadavek linky | Celková kapacita navržené sestavy Teco | Rezerva (počet volných svorek) | Výsledná rezerva v % |
 | :--- | :--- | :--- | :--- | :--- |
-| **Digitální vstupy (DI)** | 23 | `26 (7 z CPU + 19 z rozšiřujících modulů/rezerv)` | `3` | `13 %(resp. při přidání dalšího malého modulu či využití univerzálních vstupů CPU plně nad 20 %)` |
+| **Digitální vstupy (DI)** | 23 | `31 (7(z CPU) + 24(2xIB-1301)` | `8` | `25,8 %` |
 | **Analogové vstupy (AI: 4–20mA, PT)**| 7 | `14 (plně pokryto 14 univerzálními vstupy na CPU CP-2007)` | `7` | `50 %` |
 | **Tranzistorové výstupy (DO tranzistor + PWM)** | 6 (4 PWM + 2 DO)| `12 (modul OS-1401)` | `6` | `50 %` |
 | **Reléové výstupy (DO relé 230 V)**| 3 | `10 (centrální jednotka CP-2007)` | `7` | `70 %` |
