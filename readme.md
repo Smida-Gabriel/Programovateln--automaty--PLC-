@@ -181,7 +181,7 @@ Jste v roli projektanta automatizačních systémů. Zákazník požaduje navrhn
 | :----- | :------------------------------------------ | :------------------------------------ | :------------------------- | :--------------------------------------------------- |
 | **1**  | Spínaný napájecí zdroj 24 V DC na DIN lištu | `Teco PS2-60/24` *(např. PS2-60/27)*             | `TXV 003 01 (příp. ekvivalent Mean Well NDR-60-24)`| Napájení centrály a senzorů 24 V DC|
 | **2**  | Centrální jednotka (CPU)                    | `Tecomat Foxtrot 2 – CP-2007` *(např. CP-2007 nebo CP-2005)*  | `TXN 132 07`| `14× univerzální vstup (konfigurovatelný jako DI, AI, Pt100/1000, 0-20mA), 10× reléový výstup, Ethernet, TCL2, CIB`|
-| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         | `2xTecomat IB-1301` *(např. IB-1301)*               | `TXV 133 01`| `12× DI 24 V DC`|
+| **3**  | Rozšiřující modul 1 (sběrnice TCL2)         | `2xTecomat IB-1301` *(např. IB-1301)*               | `TXV 133 01`| `1 modul = 12× DI 24 V DC`|
 | **4**  | Rozšiřující modul 2 (sběrnice TCL2)         | `Tecomat OS-1401` *(např. OS-1401)*               | `TXV 144 01`| `12× tranzistorový výstup 24 V DC (z toho podpora PWM / rychlé výstupy)`|
 | **5**  | Případný další submodul / zakončení         | `TCL2-TERM (Zakončovací rezistor 120 Ω)` *(např. zakončovací člen TCL2)* | `Příslušenství TCL2`| `Základní terminace linky RS-485 pro zajištění bezchybné komunikace`|
 
